@@ -5,7 +5,7 @@
 |  dpe | `boolean` | Сборка для платформы DPE |
 |  commonData | `string[]` | Имена json файлов, которые будут подключены ко всем компилируемым шаблонам в объекте `common` |
 |  defaultLayout | `string` | Лэйаут по умолчанию |
-|  contentOnly | `boolean` | Лэйаут по умолчанию |
+|  contentOnly | `boolean` | Собирать только контент страницы, без лейаута |
 |  assetsHash | `boolean` | Добавлять или нет рандомный хеш к путям файлов |
 |  showPageList | `boolean` | Показывать список страниц |
 |  themeColor | `string` | Цвет бара на мобильных (мета-тег) |
