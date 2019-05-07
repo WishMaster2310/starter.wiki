@@ -1,7 +1,7 @@
 | ключ | тип | описание |
 |--|--|--|
-|  devStatic | `string` | путь до статики в дев режиме |
-|  buildStatic | `string` | путь до статики в билде |
+|  devStatic | `string` | путь до статики (`/public`) |
+|  buildStatic | `string` | путь до статики в билде (`/`)|
 |  dpe | `boolean` | Сборка для платформы DPE |
 |  commonData | `string[]` | Имена json файлов, которые будут подключены ко всем компилируемым шаблонам в объекте `common` |
 |  defaultLayout | `string` | Лэйаут по умолчанию |
